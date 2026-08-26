@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-memory-boundary"
+version = "0.1.0"
+description = "Memory classification and retention policy for stateful AI agents."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Carlos Perasso"}]
+license = {text = "MIT"}
+keywords = ["ai-agents", "memory", "privacy", "llm", "data-governance", "python"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+agent-memory-boundary = "agent_memory_boundary.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
